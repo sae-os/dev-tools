@@ -41,11 +41,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797603952,
-        "narHash": "sha256-ktvJwAtGGR0nN9jYPgbSQH3M1hApN/MBxWZldRsep+I=",
+        "lastModified": 1797863069,
+        "narHash": "sha256-OP8j4umcLYfC0jGttFa36B96PdH1Z0dlRFIqf1+ATeg=",
         "owner": "sae-os",
         "repo": "mess",
-        "rev": "a67fea10e8ab1842807da3bb3bf74be7c33069d3",
+        "rev": "3e2da0f513f873aea7470d06365a4d08f2e1783a",
         "type": "github"
       },
       "original": {
