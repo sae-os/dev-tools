@@ -6,14 +6,15 @@
     yolo.url = "github:sae-os/yolo";
     goose.url = "github:sae-os/goose";
     drama.url = "github:sae-os/drama";
+    ratconf.url = "github:sae-os/ratconf";
   };
-  outputs = { self, nixpkgs, mess, yolo, goose, drama }:
+  outputs = { self, nixpkgs, mess, yolo, goose, drama, ratconf }:
     let
       lib = nixpkgs.lib;
       eachSystem = lib.genAttrs [ "x86_64-linux" "aarch64-linux" ];
       toolsFor = system:
         lib.mapAttrs (_: tool: tool.packages.${system}.default)
-          ({ inherit mess yolo goose; } // lib.optionalAttrs (system == "x86_64-linux") { inherit drama; });
+          ({ inherit mess yolo goose ratconf; } // lib.optionalAttrs (system == "x86_64-linux") { inherit drama; });
     in {
       packages = eachSystem (system:
         let
@@ -48,6 +49,7 @@
             cp ${mess}/examples/manifest.{sexp,lock} .
             cp ${yolo}/examples/yolo.sexp .
             mess validate --locked
+            ratconf --help >/dev/null
             yolo validate --locked
             goose check --policy ${goose}/examples/policy.sexp --observations ${goose}/examples/observations.sexp
             ${lib.optionalString (system == "x86_64-linux") "drama --help"}
