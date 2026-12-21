@@ -104,6 +104,22 @@
     },
     "nixpkgs_4": {
       "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_5": {
+      "locked": {
         "lastModified": 1787070829,
         "narHash": "sha256-vXNVDVtvfiQuXthP0NHPFdNvvMTkGpx0UP8oddIWbNk=",
         "owner": "nixos",
@@ -118,6 +134,24 @@
         "type": "github"
       }
     },
+    "ratconf": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_4"
+      },
+      "locked": {
+        "lastModified": 1797861144,
+        "narHash": "sha256-8g3soPPfFUmHCYwA0s0EV50GyH2OBAC54La4TYvFQyE=",
+        "owner": "sae-os",
+        "repo": "ratconf",
+        "rev": "2abd65f82baa1c2fed82c7c7ae74a7cf4c30cb40",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sae-os",
+        "repo": "ratconf",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "drama": "drama",
@@ -127,12 +161,13 @@
           "mess",
           "nixpkgs"
         ],
+        "ratconf": "ratconf",
         "yolo": "yolo"
       }
     },
     "yolo": {
       "inputs": {
-        "nixpkgs": "nixpkgs_4"
+        "nixpkgs": "nixpkgs_5"
       },
       "locked": {
         "lastModified": 1797665384,
